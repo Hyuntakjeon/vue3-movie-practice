@@ -1,0 +1,10 @@
+// Reauired
+@import "../../node_modules/bootstrap/scss/functions";
+
+//Default Variable overrides
+$primary: #fdc000;
+// Required
+@import "../../node_modules/bootstrap/scss/variables";
+@import "../../node_modules/bootstrap/scss/mixins";
+
+@import "../../node_modules/bootstrap/scss/bootstrap.scss";
